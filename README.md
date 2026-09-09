@@ -1,131 +1,181 @@
 <div align="center">
-<img src="./assets/hero.svg" width="100%" alt="Wanderson Gandra: Software Engineering, SaaS, AI, Automation and Cloud" />
+<img src="./assets/hero.svg" width="100%" alt="Wanderson Gandra — Software Engineering, SaaS, AI, Automation and Cloud" />
 
 <a href="https://app.sgsseguranca.com.br">
-  <img src="https://img.shields.io/badge/SGS-LIVE%20PLATFORM-0056B3?style=for-the-badge&amp;labelColor=020617" alt="Open SGS production platform" />
+  <img src="https://img.shields.io/badge/SGS-PLATAFORMA%20EM%20PRODU%C3%87%C3%83O-0056B3?style=for-the-badge&labelColor=020617" alt="Abrir SGS em produção" />
 </a>
 &nbsp;
 <a href="https://github.com/wandersongandra/sgsseguranca">
-  <img src="https://img.shields.io/badge/CORE%20PRODUCT-SGS-0F172A?style=for-the-badge&amp;labelColor=020617" alt="Open SGS repository" />
+  <img src="https://img.shields.io/badge/PROJETO%20PRINCIPAL-SGS-0F172A?style=for-the-badge&labelColor=020617" alt="Abrir repositório SGS" />
 </a>
 &nbsp;
 <a href="https://github.com/wandersongandra">
-  <img src="https://img.shields.io/badge/GITHUB-wandersongandra-0B1220?style=for-the-badge&amp;labelColor=020617" alt="Open Wanderson Gandra GitHub profile" />
+  <img src="https://img.shields.io/badge/GITHUB-wandersongandra-0B1220?style=for-the-badge&labelColor=020617" alt="Perfil de Wanderson Gandra no GitHub" />
 </a>
 </div>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-About
-I'm Wanderson Gandra. I came to software from occupational safety, which probably explains why I care more about whether a system holds up in real operations than whether it looks clever on paper.
-Most of my time goes into building products that companies actually depend on: access control, audit trails, documents that can't be lost, numbers people can trust. If a feature doesn't make someone's work safer or simpler, I have a hard time justifying it.
+
+## Sobre / About
+
+Sou **Wanderson Gandra**, estudante de Engenharia de Software e desenvolvedor focado em produtos digitais, SaaS, automação, segurança de aplicações e inteligência artificial.
+
+Minha experiência anterior em Segurança do Trabalho influencia diretamente a forma como desenvolvo software: priorizo rastreabilidade, controle de acesso, auditoria, confiabilidade, operação real e redução de risco, não apenas interfaces ou funcionalidades isoladas.
+
+I build software with a production-first mindset, combining product engineering, security, observability and practical automation.
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-What I'm building
+
+## Produto principal / Core product
+
 <a href="https://app.sgsseguranca.com.br">
-  <img src="./assets/sgs-card.svg" width="100%" alt="SGS: Sistema de Gestão de Segurança" />
+  <img src="./assets/sgs-card.svg" width="100%" alt="SGS — Sistema de Gestão de Segurança" />
 </a>
-SGS (Sistema de Gestão de Segurança) is a multi-tenant SaaS for occupational health and safety in Brazil. Companies use it to manage regulated documents, run inspections, control who sees what, and track safety indicators across sites. It's in production and used by real clients, not a demo.
-Production: https://app.sgsseguranca.com.br
-Repository: https://github.com/wandersongandra/sgsseguranca
-Built with:
+
+### SGS — Sistema de Gestão de Segurança
+
+Plataforma **SaaS B2B multi-tenant** para gestão de Saúde e Segurança do Trabalho. O sistema centraliza documentos governados, inspeções, permissões, evidências, indicadores, auditoria e fluxos operacionais em uma arquitetura preparada para produção.
+
+**Produção:** https://app.sgsseguranca.com.br  
+**Repositório:** https://github.com/wandersongandra/sgsseguranca
+
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,nestjs,nodejs,postgres,redis,docker,github,linux&amp;theme=dark&amp;perline=10" alt="SGS core technology stack" />
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,nestjs,nodejs,postgres,redis,docker,github,linux&theme=dark&perline=10" alt="Stack principal do SGS" />
 </div>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-Other projects
+
+## Projetos selecionados / Selected projects
+
 <a href="https://github.com/wandersongandra/gandra-tech">
-  <img src="./assets/gandra-card.svg" width="100%" alt="Gandra Tecnologia project card" />
+  <img src="./assets/gandra-card.svg" width="100%" alt="Gandra Tecnologia" />
 </a>
+
+**Gandra Tecnologia** — site institucional e vitrine de produtos digitais com Next.js, TypeScript, GSAP e motion design.
 
 <a href="https://github.com/wandersongandra/Neg-o-IA">
-  <img src="./assets/negao-card.svg" width="100%" alt="Negão AI project card" />
+  <img src="./assets/negao-card.svg" width="100%" alt="Sophie AI Assistant" />
 </a>
+
+**Sophie** — assistente pessoal de IA com FastAPI, Next.js, PostgreSQL, Redis, memória, voz, automações e arquitetura para agentes.
 
 <a href="https://github.com/wandersongandra/ajn-engenharia-site">
-  <img src="./assets/ajn-card.svg" width="100%" alt="AJN Engenharia project card" />
+  <img src="./assets/ajn-card.svg" width="100%" alt="AJN Engenharia" />
 </a>
 
+**AJN Engenharia** — experiência institucional moderna com React, Vite, Three.js, SEO por página e conteúdo técnico.
+
+**Seda & Motim** — e-commerce full stack com storefront, painel administrativo, Fastify, PostgreSQL, Drizzle e storage compatível com S3.  
+https://github.com/wandersongandra/seda-motim
+
 <a href="https://github.com/wandersongandra/baixador_musica">
-  <img src="./assets/hyper-card.svg" width="100%" alt="Hyper Downloader project card" />
+  <img src="./assets/hyper-card.svg" width="100%" alt="Hyper Downloader" />
 </a>
+
+**Hyper Downloader** — aplicação Python com interface web e CLI para processamento de mídia com yt-dlp e FFmpeg.
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-Stack
-What I reach for most often:
-Application
+
+## Stack
+
+### Aplicação / Application
+
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,python,fastapi&amp;theme=dark&amp;perline=9" alt="Application technologies" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,python,fastapi&theme=dark&perline=9" alt="Tecnologias de aplicação" />
 </div>
-Data
+
+### Dados / Data
+
 <div align="center">
-<img src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" alt="Data technologies" />
+<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="Tecnologias de dados" />
 </div>
-Infrastructure
+
+### Infraestrutura / Infrastructure
+
 <div align="center">
-<img src="https://skillicons.dev/icons?i=docker,linux,github,vercel,nginx&amp;theme=dark" alt="Infrastructure technologies" />
+<img src="https://skillicons.dev/icons?i=docker,linux,github,vercel,nginx&theme=dark" alt="Tecnologias de infraestrutura" />
 </div>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-How I work
-<img src="./assets/architecture.svg" width="100%" alt="System architecture model connecting product, software, security, operations, intelligence and scale" />
+
+## Como eu trabalho / Engineering approach
+
+<img src="./assets/architecture.svg" width="100%" alt="Modelo de arquitetura conectando produto, software, segurança, operações, inteligência e escala" />
+
 <table>
 <tr>
 <td width="25%" valign="top">
-Software
-Architecture
-APIs
-Modularity
-Testing
-Performance
-Scalability
+<strong>Software</strong><br><br>
+Arquitetura<br>
+APIs<br>
+Modularidade<br>
+Testes<br>
+Performance<br>
+Escalabilidade
 </td>
 <td width="25%" valign="top">
-Security
-Authentication
-Authorization
-RBAC
-Tenant isolation
-Auditability
+<strong>Segurança</strong><br><br>
+Autenticação<br>
+Autorização<br>
+RBAC<br>
+Isolamento multi-tenant<br>
+Auditoria<br>
 Secure APIs
 </td>
 <td width="25%" valign="top">
-AI
-LLMs
-Agents
-RAG
-Tool calling
-Memory
-Orchestration
+<strong>IA</strong><br><br>
+LLMs<br>
+Agentes<br>
+RAG<br>
+Tool calling<br>
+Memória<br>
+Orquestração
 </td>
 <td width="25%" valign="top">
-Infrastructure
-Containers
-CI/CD
-Workers
-Caching
-Observability
+<strong>Infraestrutura</strong><br><br>
+Containers<br>
+CI/CD<br>
+Workers<br>
+Cache<br>
+Observabilidade<br>
 Cloud
 </td>
 </tr>
 </table>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-Right now
-<img src="./assets/mission.svg" width="100%" alt="Current focus: product, company, engineering and intelligence" />
+
+## Agora / Right now
+
+<img src="./assets/mission.svg" width="100%" alt="Foco atual: produto, empresa, engenharia e inteligência" />
+
+Meu foco atual é evoluir sistemas reais de ponta a ponta: produto, backend, frontend, banco de dados, CI/CD, segurança, observabilidade e recursos de IA aplicados a operações empresariais.
+
 <img src="./assets/divider.svg" width="100%" alt="" />
-GitHub stats
+
+## GitHub
+
 <div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=wandersongandra&amp;show_icons=true&amp;hide_border=true&amp;bg_color=020617&amp;title_color=38BDF8&amp;icon_color=38BDF8&amp;text_color=CBD5E1&amp;ring_color=0056B3" alt="Wanderson Gandra GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wandersongandra&amp;layout=compact&amp;hide_border=true&amp;langs_count=10&amp;bg_color=020617&amp;title_color=38BDF8&amp;text_color=CBD5E1" alt="Most used languages on public repositories" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=wandersongandra&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&ring_color=0056B3" alt="Estatísticas do GitHub de Wanderson Gandra" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wandersongandra&layout=compact&hide_border=true&langs_count=10&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" alt="Linguagens mais utilizadas" />
 
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=wandersongandra&amp;bg_color=020617&amp;color=94A3B8&amp;line=0284C7&amp;point=38BDF8&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" />
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=wandersongandra&bg_color=020617&color=94A3B8&line=0284C7&point=38BDF8&area=true&hide_border=true" alt="Atividade de contribuições no GitHub" />
 </div>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
+
 <div align="center">
-Software Engineering   /   SaaS   /   AI   /   Automation   /   Cloud
+<strong>Software Engineering / SaaS / AI / Automation / Cloud</strong>
 
-SGS Production
-  •  
-GitHub
-  •  
-SGS Repository
+<br><br>
 
+<a href="https://app.sgsseguranca.com.br">SGS Production</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/wandersongandra">GitHub</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/wandersongandra/sgsseguranca">SGS Repository</a>
 
-<img src="./assets/footer.svg" width="100%" alt="Wanderson Gandra, Gandra Tecnologia" />
+<br><br>
+
+<img src="./assets/footer.svg" width="100%" alt="Wanderson Gandra — Gandra Tecnologia" />
 </div>
