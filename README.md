@@ -1,181 +1,116 @@
 <div align="center">
-<img src="./assets/hero.svg" width="100%" alt="Wanderson Gandra — Software Engineering, SaaS, AI, Automation and Cloud" />
-
-<a href="https://app.sgsseguranca.com.br">
-  <img src="https://img.shields.io/badge/SGS-PLATAFORMA%20EM%20PRODU%C3%87%C3%83O-0056B3?style=for-the-badge&labelColor=020617" alt="Abrir SGS em produção" />
-</a>
-&nbsp;
-<a href="https://github.com/wandersongandra/sgsseguranca">
-  <img src="https://img.shields.io/badge/PROJETO%20PRINCIPAL-SGS-0F172A?style=for-the-badge&labelColor=020617" alt="Abrir repositório SGS" />
-</a>
-&nbsp;
-<a href="https://github.com/wandersongandra">
-  <img src="https://img.shields.io/badge/GITHUB-wandersongandra-0B1220?style=for-the-badge&labelColor=020617" alt="Perfil de Wanderson Gandra no GitHub" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Gandra Tecnologia — Wanderson Gandra, estúdio de software digital" width="100%">
+</picture>
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+Wanderson Gandra é fundador da [Gandra Tecnologia](https://gandra.tech) (Gandra Tech), estúdio de software digital com atendimento remoto no Brasil. O estúdio desenvolve sites institucionais, portfólios profissionais, sistemas sob medida, automações e aplicações web para empresas e profissionais em todo o país.
 
-## Sobre / About
+<div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-servicos-dark.svg">
+  <img src="assets/sec-servicos-light.svg" alt="Serviços" width="100%">
+</picture>
+</div>
 
-Sou **Wanderson Gandra**, estudante de Engenharia de Software e desenvolvedor focado em produtos digitais, SaaS, automação, segurança de aplicações e inteligência artificial.
+**Sites institucionais.** Presença digital profissional para explicar o negócio e gerar confiança.
 
-Minha experiência anterior em Segurança do Trabalho influencia diretamente a forma como desenvolvo software: priorizo rastreabilidade, controle de acesso, auditoria, confiabilidade, operação real e redução de risco, não apenas interfaces ou funcionalidades isoladas.
+**Portfólios profissionais.** Uma apresentação digital autoral para mostrar trabalho, trajetória e serviços.
 
-I build software with a production-first mindset, combining product engineering, security, observability and practical automation.
+**Sistemas sob medida.** Software para organizar a operação interna, dashboards, fluxos de trabalho e regras de negócio.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+**Aplicações web.** Produtos e experiências acessados pelo navegador por clientes, equipes ou usuários finais.
 
-## Produto principal / Core product
+**Automação de processos e integrações.** Conexão de ferramentas e sistemas para automatizar rotinas e sincronizar dados entre etapas.
 
-<a href="https://app.sgsseguranca.com.br">
-  <img src="./assets/sgs-card.svg" width="100%" alt="SGS — Sistema de Gestão de Segurança" />
+<div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-trabalhos-dark.svg">
+  <img src="assets/sec-trabalhos-light.svg" alt="Trabalhos selecionados" width="100%">
+</picture>
+</div>
+
+<a href="https://gandra.tech/trabalhos/sgs">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-sgs-dark.svg">
+  <img src="assets/card-sgs-light.svg" alt="SGS Segurança — plataforma digital, 2026. Produto próprio da Gandra Tecnologia, com acesso restrito." width="100%">
+</picture>
 </a>
 
-### SGS — Sistema de Gestão de Segurança
+Plataforma digital, 2026. produto próprio da gandra tecnologia, com acesso restrito.
 
-Plataforma **SaaS B2B multi-tenant** para gestão de Saúde e Segurança do Trabalho. O sistema centraliza documentos governados, inspeções, permissões, evidências, indicadores, auditoria e fluxos operacionais em uma arquitetura preparada para produção.
-
-**Produção:** https://app.sgsseguranca.com.br  
-**Repositório:** https://github.com/wandersongandra/sgsseguranca
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,nestjs,nodejs,postgres,redis,docker,github,linux&theme=dark&perline=10" alt="Stack principal do SGS" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Projetos selecionados / Selected projects
-
-<a href="https://github.com/wandersongandra/gandra-tech">
-  <img src="./assets/gandra-card.svg" width="100%" alt="Gandra Tecnologia" />
+<a href="https://www.telmaformadoraeducacional.com.br/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-telma-santos-dark.svg">
+  <img src="assets/card-telma-santos-light.svg" alt="Portfólio Telma Santos — portfólio profissional, 2026." width="100%">
+</picture>
 </a>
 
-**Gandra Tecnologia** — site institucional e vitrine de produtos digitais com Next.js, TypeScript, GSAP e motion design.
+Portfólio profissional, 2026. [Case no portfólio](https://gandra.tech/trabalhos/telma-santos)
 
-<a href="https://github.com/wandersongandra/Neg-o-IA">
-  <img src="./assets/negao-card.svg" width="100%" alt="Sophie AI Assistant" />
+<a href="https://www.gisleynunesimoveis.com.br/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-gisley-nunes-dark.svg">
+  <img src="assets/card-gisley-nunes-light.svg" alt="Gisley Nunes Imóveis — site e painel administrativo, 2026." width="100%">
+</picture>
 </a>
 
-**Sophie** — assistente pessoal de IA com FastAPI, Next.js, PostgreSQL, Redis, memória, voz, automações e arquitetura para agentes.
+Site e painel administrativo, 2026. [Case no portfólio](https://gandra.tech/trabalhos/gisley-nunes-imoveis)
 
-<a href="https://github.com/wandersongandra/ajn-engenharia-site">
-  <img src="./assets/ajn-card.svg" width="100%" alt="AJN Engenharia" />
+<a href="https://ajnengenharia.com.br/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-ajn-dark.svg">
+  <img src="assets/card-ajn-light.svg" alt="AJN Consultoria e Engenharia — site institucional, 2026." width="100%">
+</picture>
 </a>
 
-**AJN Engenharia** — experiência institucional moderna com React, Vite, Three.js, SEO por página e conteúdo técnico.
+Site institucional, 2026. [Case no portfólio](https://gandra.tech/trabalhos/ajn-consultoria-engenharia)
 
-**Seda & Motim** — e-commerce full stack com storefront, painel administrativo, Fastify, PostgreSQL, Drizzle e storage compatível com S3.  
-https://github.com/wandersongandra/seda-motim
-
-<a href="https://github.com/wandersongandra/baixador_musica">
-  <img src="./assets/hyper-card.svg" width="100%" alt="Hyper Downloader" />
+<a href="https://laboratoriodentalaraujo.com.br/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-laboratorio-dental-araujo-dark.svg">
+  <img src="assets/card-laboratorio-dental-araujo-light.svg" alt="Laboratório Dental Araújo — site institucional e SEO, 2026." width="100%">
+</picture>
 </a>
 
-**Hyper Downloader** — aplicação Python com interface web e CLI para processamento de mídia com yt-dlp e FFmpeg.
+Site institucional e seo, 2026. [Case no portfólio](https://gandra.tech/trabalhos/laboratorio-dental-araujo)
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+Os cinco trabalhos estão no [portfólio da Gandra Tech](https://gandra.tech/trabalhos).
 
-## Stack
-
-### Aplicação / Application
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,python,fastapi&theme=dark&perline=9" alt="Tecnologias de aplicação" />
+<div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark.svg">
+  <img src="assets/sec-stack-light.svg" alt="Stack" width="100%">
+</picture>
 </div>
 
-### Dados / Data
+<p>
+<img src="assets/badges/typescript.svg" alt="TypeScript" height="26"> <img src="assets/badges/react.svg" alt="React" height="26"> <img src="assets/badges/nextjs.svg" alt="Next.js" height="26"> <img src="assets/badges/astro.svg" alt="Astro" height="26"> <img src="assets/badges/nodejs.svg" alt="Node.js" height="26"> <img src="assets/badges/laravel.svg" alt="Laravel" height="26"> <img src="assets/badges/python.svg" alt="Python" height="26"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="26"> <img src="assets/badges/cloudflare.svg" alt="Cloudflare" height="26"> <img src="assets/badges/docker.svg" alt="Docker" height="26">
+</p>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="Tecnologias de dados" />
+Inventário usado nos projetos da Gandra Tecnologia:
+
+- **Front** — HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, GSAP, Lenis, Tailwind, Vite, Motion, OGL, WordPress
+- **Back** — Node.js, PHP, Laravel, Python, NestJS, FastAPI, Fastify
+- **Infra** — Docker, Cloudflare Pages, Cloudflare Workers, GitHub, Nginx, AWS S3, Vercel, Firebase
+- **Dados** — PostgreSQL, MySQL, Redis, Supabase
+- **Mobile** — Flutter
+- **Ferramentas** — Playwright, Figma, n8n, IA
+
+<div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-contato-dark.svg">
+  <img src="assets/sec-contato-light.svg" alt="Vamos conversar" width="100%">
+</picture>
 </div>
 
-### Infraestrutura / Infrastructure
+[gandra.tech](https://gandra.tech)  
+[contato@gandra.tech](mailto:contato@gandra.tech)
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=docker,linux,github,vercel,nginx&theme=dark" alt="Tecnologias de infraestrutura" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Como eu trabalho / Engineering approach
-
-<img src="./assets/architecture.svg" width="100%" alt="Modelo de arquitetura conectando produto, software, segurança, operações, inteligência e escala" />
-
-<table>
-<tr>
-<td width="25%" valign="top">
-<strong>Software</strong><br><br>
-Arquitetura<br>
-APIs<br>
-Modularidade<br>
-Testes<br>
-Performance<br>
-Escalabilidade
-</td>
-<td width="25%" valign="top">
-<strong>Segurança</strong><br><br>
-Autenticação<br>
-Autorização<br>
-RBAC<br>
-Isolamento multi-tenant<br>
-Auditoria<br>
-Secure APIs
-</td>
-<td width="25%" valign="top">
-<strong>IA</strong><br><br>
-LLMs<br>
-Agentes<br>
-RAG<br>
-Tool calling<br>
-Memória<br>
-Orquestração
-</td>
-<td width="25%" valign="top">
-<strong>Infraestrutura</strong><br><br>
-Containers<br>
-CI/CD<br>
-Workers<br>
-Cache<br>
-Observabilidade<br>
-Cloud
-</td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Agora / Right now
-
-<img src="./assets/mission.svg" width="100%" alt="Foco atual: produto, empresa, engenharia e inteligência" />
-
-Meu foco atual é evoluir sistemas reais de ponta a ponta: produto, backend, frontend, banco de dados, CI/CD, segurança, observabilidade e recursos de IA aplicados a operações empresariais.
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## GitHub
-
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=wandersongandra&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&ring_color=0056B3" alt="Estatísticas do GitHub de Wanderson Gandra" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wandersongandra&layout=compact&hide_border=true&langs_count=10&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" alt="Linguagens mais utilizadas" />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=wandersongandra&bg_color=020617&color=94A3B8&line=0284C7&point=38BDF8&area=true&hide_border=true" alt="Atividade de contribuições no GitHub" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<div align="center">
-<strong>Software Engineering / SaaS / AI / Automation / Cloud</strong>
-
-<br><br>
-
-<a href="https://app.sgsseguranca.com.br">SGS Production</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="https://github.com/wandersongandra">GitHub</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="https://github.com/wandersongandra/sgsseguranca">SGS Repository</a>
-
-<br><br>
-
-<img src="./assets/footer.svg" width="100%" alt="Wanderson Gandra — Gandra Tecnologia" />
-</div>
+<a href="https://gandra.tech">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rodape-dark.svg">
+  <img src="assets/rodape-light.svg" alt="Gandra Tecnologia — gandra.tech" width="100%">
+</picture>
+</a>
